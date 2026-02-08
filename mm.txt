@@ -1,0 +1,3 @@
+prasu202324_db_user
+I8oCWDmEn7i9D8Un
+mongodb+srv://prasu202324_db_user:<db_password>@cluster0.kla2vqs.mongodb.net/?appName=Cluster0
